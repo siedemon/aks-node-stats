@@ -13,4 +13,4 @@ Install the required dependencies using `pip`:
 ```bash
 pip install kubernetes requests
 
-python3 aks_nodes.py --all
+python3 aks-nodes.py --all
